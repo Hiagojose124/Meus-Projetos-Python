@@ -1,9 +1,10 @@
-# Calculadora de Média
-## Sobre o projeto
+# 1. Calculadora de Média
+Recebe duas notas, calcula a média e informa se o aluno
+foi aprovado ou reprovado.
 
-Esse é o meu primeiro projeto próprio em Python!
-O programa recebe duas notas do aluno, calcula a média e informa
-se ele foi aprovado ou reprovado.
+# 2. Calculadora de Desconto
+Recebe o preço de um produto, aplica 10%
+de desconto e mostra o valor final.
 
 ## Tecnologia utilizada 
 -Python
