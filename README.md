@@ -6,7 +6,7 @@ foi aprovado ou reprovado.
 Recebe o preço de um produto, aplica 10%
 de desconto e mostra o valor final.
 
-# 2. Desafio 06 - dobro, triplo e raiz quadrada
+# 3. Desafio 06 - dobro, triplo e raiz quadrada
 Recebe um número e mostra o seu dobro, triplo e raiz quadrada.
 
 ## Tecnologia utilizada 
